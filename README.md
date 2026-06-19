@@ -254,7 +254,7 @@ voting-ensemble-learning/
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/voting-ensemble-learning.git
+git clone https://github.com/Sharif-Abusad/voting-ensemble-learning.git
 ```
 
 Navigate to project directory:
